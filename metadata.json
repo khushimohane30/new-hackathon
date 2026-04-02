@@ -1,0 +1,8 @@
+{
+  "name": "EcoScan AI",
+  "description": "AI-powered plastic waste detection and municipal management system with real-time geo-tagging and heatmaps.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
